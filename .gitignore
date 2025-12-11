@@ -1,0 +1,16 @@
+# Log files
+*.log
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Node.js
+node_modules/
+.pnp
+.pnp.js
+
+# Frontend build artifacts
+build/
+.env.local
